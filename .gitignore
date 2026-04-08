@@ -1,0 +1,93 @@
+# =========================
+# SISTEMA OPERACIONAL
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# NODE / JAVASCRIPT
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build
+dist/
+build/
+.next/
+out/
+
+# Ambiente
+.env
+.env.local
+.env.*.local
+
+# =========================
+# JAVA
+# =========================
+*.class
+*.jar
+*.war
+*.ear
+target/
+bin/
+out/
+
+# IDEs Java
+*.log
+
+# =========================
+# IDEs / EDITORES
+# =========================
+
+# VSCode
+.vscode/
+
+# IntelliJ / WebStorm
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# =========================
+# LOGS
+# =========================
+logs/
+*.log
+
+# =========================
+# TESTES
+# =========================
+coverage/
+
+# =========================
+# CACHE / TEMP
+# =========================
+.cache/
+.tmp/
+.temp/
+
+# =========================
+# ARQUIVOS DE SISTEMA
+# =========================
+*.swp
+*.swo
+*~
+
+# =========================
+# DEPLOY / PRODUÇÃO
+# =========================
+.vercel
+.netlify
+
+# =========================
+# SEGURANÇA
+# =========================
+*.pem
+*.key
+*.crt

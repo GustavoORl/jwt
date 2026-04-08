@@ -1,0 +1,19 @@
+{
+  "name": "login_jwt",
+  "version": "1.0.0",
+  "description": "API rest - Uma API REST (ou RESTful API) é um tipo de interface de comunicação entre sistemas que segue os princípios da arquitetura REST — Representational State Transfer.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@hapi/joi": "^17.1.1",
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.1"
+  }
+}
